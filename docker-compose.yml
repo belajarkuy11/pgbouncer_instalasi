@@ -1,0 +1,10 @@
+services:
+  pgbouncer:
+    image: edoburu/pgbouncer
+    container_name: pgbouncer
+    restart: always
+    ports:
+      - "6432:6432"
+    volumes:
+      - ./conf/pgbouncer.ini:/etc/pgbouncer/pgbouncer.ini
+      - ./conf/userlist.txt:/etc/pgbouncer/userlist.txt

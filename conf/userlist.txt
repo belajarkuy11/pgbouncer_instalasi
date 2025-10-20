@@ -1,0 +1,1 @@
+"admin" "SCRAM-SHA-256$4096:xiI0ZcIUD0hftMZXui97YA==$fnvlTUc0iJnJgTKUnnAkjTRApvUrzwlb4gw4RwnhxvI=:RK4u8ZKnbN8MIbfr7dKgPHBYBowQY0MkMuPdCAqhqaY="
